@@ -27,7 +27,7 @@ function Footer() {
             families to the sacred lands with grace, dignity and uncompromising care.
           </p>
           <p className="footer-text">Office No. 40-41, Fero Centre, 54-Shadman Market, Lahore, Pakistan</p>
-          <p className="footer-text">+92 42 3546 6400 · 0328 1887646 · 0302 4358407</p>
+          <p className="footer-text">0313 4858607</p>
           <p className="footer-text">liaqathaseebpk786@gmail.com</p>
           <p className="footer-socials">
             <a href="https://www.instagram.com/liaqathaseebpk?igsh=MTRmZDllaWFyd24=">@liaqathaseebpk</a>
@@ -71,7 +71,7 @@ function Footer() {
         <p className="footer-arabic">بسم الله الرحمن الرحيم</p>
       </div>
 
-      <a href="https://wa.me/923281887646" className="whatsapp-float" aria-label="WhatsApp our advisor">
+      <a href="https://wa.me/923134858607" className="whatsapp-float" aria-label="WhatsApp our advisor">
         WhatsApp our advisor
       </a>
     </footer>

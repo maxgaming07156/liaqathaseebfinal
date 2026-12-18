@@ -157,8 +157,8 @@ function Contact() {
                     Send Consultation Request
                   </button>
                   <div className="form-alts">
-                    <a href="tel:+923281887646" className="btn btn-outline">Call 0328 1887646</a>
-                    <a href="https://wa.me/923281887646" className="btn btn-outline">WhatsApp Us</a>
+                    <a href="tel:+923134858607" className="btn btn-outline">Call 0313 4858607</a>
+                    <a href="https://wa.me/923134858607" className="btn btn-outline">WhatsApp Us</a>
                   </div>
                 </div>
               </form>
@@ -190,9 +190,7 @@ function Contact() {
                 <li>
                   <span className="office-icon">📞</span>
                   <span>
-                    <a href="tel:+924235466400">+92 42 3546 6400</a><br />
-                    <a href="tel:+923281887646">0328 1887646</a><br />
-                    <a href="tel:+923024358407">0302 4358407</a>
+                    <a href="tel:+923134858607">0313 4858607</a>
                   </span>
                 </li>
                 <li>

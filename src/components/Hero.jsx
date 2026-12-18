@@ -30,7 +30,7 @@ function Hero() {
         <div className="hero-buttons">
           <a href="#packages" className="btn btn-primary">Explore Packages</a>
           <a href="#contact" className="btn btn-outline">Book Consultation</a>
-          <a href="https://wa.me/923281887646" className="btn btn-outline">WhatsApp</a>
+          <a href="https://wa.me/923134858607" className="btn btn-outline">WhatsApp</a>
         </div>
 
         <div className="hero-meta">
